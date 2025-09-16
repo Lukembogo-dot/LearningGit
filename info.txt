@@ -37,3 +37,23 @@ operable program or batch file.
 C:\Users\ADMIN\Desktop>ls
 'ls' is not recognized as an internal or external command,
 operable program or batch file.
+
+$ git checkout Homepage/Luke
+Already on 'Homepage/Luke'
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (Homepage/Luke)      
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.   
+created; -m option ignored)
+ info.txt | 26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insecreated; -m option ignored)
+ info.txt | 26 ++++++++++++++++++++++++++       
+ 1 file changed, 26 insertions(+)
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
+$ git checkout Aboutpage/Mbogo
+Switched to branch 'Aboutpage/Mbogo'
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (Aboutpage/Mbogo)    
+$
