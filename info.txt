@@ -57,3 +57,49 @@ Switched to branch 'Aboutpage/Mbogo'
 
 ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (Aboutpage/Mbogo)    
 $
+
+Error
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (Aboutpage/Mbogo)
+$ git checkout main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+Auto-merging info.txt
+CONFLICT (content): Merge conflict in info.txt
+Auto-merging info.txt
+CONFLICT (content): Merge conflict in info.txt
+Automatic merge failed; fix conflicts and then commit the result.     
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main|MERGING)     
+$  git merge -m "second changes" Ab
+$  git merge -m "second changes" Aboutpage/Mbogo
+fatal: You have not concluded your merge (MERGE_HEAD exists).
+Please, commit your changes before you merge.
+
+[main 180bfae] third time
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2[main 180bfae] third time
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
+$  git merge -m "second changes" Aboutpage/Mbogo
+Already up to date.
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
+$ git push
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 8 threads
+remote: Resolving deltas:  80% (4/5remote: Resolving deltas: 100% (5/5remote: Resolving deltas: 100% (5/5), completed with 2 local objects.
+To https://github.com/Lukembogo-dot/LearningGit.git
+   86fa9fa..180bfae  main -> main
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
+$ git branch
+  Aboutpage/Mbogo
+  Homepage/Luke
+* main
+
+ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
+$ git checkout Aboutpage/Mbogo
+Switched to branch 'Aboutpage/Mbogo'
+
+ADMIN@Luke
