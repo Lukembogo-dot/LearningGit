@@ -37,29 +37,3 @@ operable program or batch file.
 C:\Users\ADMIN\Desktop>ls
 'ls' is not recognized as an internal or external command,
 operable program or batch file.
-
-Gitbash terminal
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
-$ git branch
-* main
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
-$ git branch Homepage/Luke
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
-$ git branch
-  Homepage/Luke
-* main
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (main)
-$ git branch Aboutpage/Mbogo
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Daktop/Teach2Give/Week1/Day2 (main)
-$ git checkout Homepage/Luke
-ktop/Teach2Give/Week1/Day2 (main)
-$ git checkout Homepage/Luke
-Switched to branch 'Homepage/Luke'
-
-ADMIN@Luke MINGW64 ~/Desktop/Teach2Give/Week1/Day2 (Homepage/Luke)      
-$
