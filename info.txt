@@ -1,0 +1,39 @@
+Microsoft Windows [Version 10.0.26100.6584]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ADMIN>git --version
+git version 2.48.1.windows.1
+
+C:\Users\ADMIN>git cofig --global user.name "Luke"
+git: 'cofig' is not a git command. See 'git --help'.
+
+The most similar command is
+        config
+
+C:\Users\ADMIN>git config --global user.name "Luke"
+
+C:\Users\ADMIN>git config --global user.name
+Luke
+
+C:\Users\ADMIN>git config --global user.email "lukembogo5@gmail.com"
+
+C:\Users\ADMIN>git config --global user.email
+lukembogo5@gmail.com
+
+C:\Users\ADMIN>pwd
+'pwd' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ADMIN> pwd
+'pwd' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ADMIN>cd Desktop/
+
+C:\Users\ADMIN\Desktop>pwd
+'pwd' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ADMIN\Desktop>ls
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
